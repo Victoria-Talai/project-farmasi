@@ -1,0 +1,68 @@
+<!--* varianta cu create -->
+    <!--! Pasul 1 -->
+            npx create-react-app app 
+        <!--? daca nu merge incearca -->
+            npx create-react-app app --use-npm --no-template
+        <!--? daca inca aparea eroarea cu Dependencies, incearca urmatorii pasi -->
+        <!--! Pasul 1.1 -->
+            cd app
+            Remove-Item -Recurse -Force node_modules
+            Remove-Item package-lock.json
+        <!--! Pasul 1.2 -->
+            npm install
+    <!-- ! Pasul 2 -->
+            cd app
+    <!--! Pasul 3 -->
+            npm start
+        <!--? daca nu mrege incearca -->
+            npm install ajv@latest
+        <!--? incerca din nou -->
+            npm start
+        <!--* Ar trebui sa se deschida pagina in browser cu logo la react -->
+
+
+
+
+
+
+
+<!--* varianta cu vite -->
+    <!--! Pasul 1  -->
+        npm create vite@latest app -- --template react       
+    <!--! Pasul 2 -->
+        confirma instalarea cu:  ynpm
+    <!--! Pasul 3 -->
+        Alege: React
+    <!--! Pasul 4  -->
+        Alege: JavaScipt
+    <!--! Pasul 5 -->
+        cd app
+    <!--! Pasul 6-->
+        npm install
+    <!--! Pasul 7  -->
+        npm run dev
+        <!--? Deschide in browser linkul de la localhost-->
+
+<!-- face folderul comprimat -->
+npm run build
+
+
+
+
+
+
+<!--* Altele -->
+    <!--! nav -->
+    npm i react-router-dom@6
+
+    <!-- ! media -->
+        npm install react-player 
+
+    <!--! webpack  -->
+        <!--? instalarea -->
+            npm install webpack webpack-cli --save-dev
+        <!--? excutarea -->
+            npm run build
+
+            <!-- !schimbarea limbilor -->
+                npm i i18next react-i18next
